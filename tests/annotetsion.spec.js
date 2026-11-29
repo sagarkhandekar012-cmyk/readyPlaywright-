@@ -8,7 +8,7 @@ test.beforeAll(async ({ browser }) => {
     page = await context.newPage();
     console.log('.....statrt.....');
 });
-
+ 
 test.afterAll(async () => {
     if (context) await context.close();
     console.log('-----END-----');
