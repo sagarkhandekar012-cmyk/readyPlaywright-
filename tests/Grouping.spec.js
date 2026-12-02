@@ -1,7 +1,7 @@
 import {test, expect} from '@playwright/test';
 
 
-let page;
+let page; 
 let context;
 test.beforeAll(async ({ browser }) => {
     context = await browser.newContext(); // Removed 'const'
