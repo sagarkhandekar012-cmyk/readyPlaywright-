@@ -16,7 +16,7 @@ test.skip('alert', async ({page}) => {
 
     await page.waitForTimeout(5000); /* here we are waiting for the alert to appear */
 
-});
+}); 
 
 //2
 test.skip('Confirmation Dialog-Alert with OK and Cancel buttons', async ({page}) => { 
