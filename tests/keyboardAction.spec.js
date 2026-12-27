@@ -1,7 +1,7 @@
 const {test, expect} = require('@playwright/test');
 
 test('Keyboard Action', async ({ page }) => {
-
+          
     await page.goto("https://gotranscript.com/text-compare");
 
     //await page.locator("name='text1'").fill('i am doing the practice of keyboard action'); // Fill the text area with the specified text
