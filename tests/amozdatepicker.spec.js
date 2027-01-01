@@ -7,7 +7,7 @@ test('Date  Picker', async({page}) => {
     const isEmailInputEnabled = page.locator("//input[@placeholder='Enter Email Id']")
     await expect(isEmailInputEnabled).toBeEnabled();
     await isEmailInputEnabled.fill('shopby@yopmail.com');
-    await expect(isEmailInputEnabled).toHaveValue("shopby@yopmail.com");
+    await expect(isEmailInputEnabled).toHaveValue("shopby@yopmail.com");  
 
     const passwordInput = page.getByRole('textbox', { name: 'Password' });
     await passwordInput.fill('Test@123');

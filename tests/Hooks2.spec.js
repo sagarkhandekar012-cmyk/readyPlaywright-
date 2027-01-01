@@ -6,7 +6,7 @@ let page;
 test.beforeEach(async ({ browser }) => {
   page = await browser.newPage();
     // open login page
-    await page.goto('https://testing.companyadmin-amoz.betadelivery.com/login');
+    await page.goto('https://testing.companyadmin-amoz.betadelivery.com/login');   
 
     // login with valid user credentials
     await page.locator("//input[@placeholder='Enter Email Id']").fill('shopby@yopmail.com');

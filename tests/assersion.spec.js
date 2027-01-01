@@ -19,6 +19,6 @@ test('AssersionTest',async ({page})=>{ // in to under this line we will be write
    await expect (mailBox).toBeEnabled()
    // 4.1 expect (locator).toBeDisabled()
 
+             
    
-   
-})
+});

@@ -3,7 +3,7 @@ const { test, expect } = require('@playwright/test');
 
 test('homePage', async ({ page }) => {
 
-    // open login page
+    // open login page. 
     await page.goto('https://testing.companyadmin-amoz.betadelivery.com/login');
 
     // login with valid user credentials

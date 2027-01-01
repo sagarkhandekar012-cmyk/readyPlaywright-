@@ -8,7 +8,7 @@ await page.locator("//input[@placeholder='Enter your email']").fill('amozit@yopm
 await page.locator("//input[@placeholder='Enter your password']").fill('Admin@123');
 await page.locator("//*[name()='path' and contains(@d,'m2 2 20 20')]").hover();
 await page.locator("//*[name()='path' and contains(@d,'m2 2 20 20')]").click();
-await page.locator("//button[normalize-space()='Sign In']").click();
+await page.locator("//button[normalize-space()='Sign In']").click();   
 
 await page.locator("//input[@aria-label='Character 1 of 4']").fill('1');
 await page.locator("//input[@aria-label='Character 2 of 4']").fill('2');
